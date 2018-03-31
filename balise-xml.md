@@ -1,0 +1,31 @@
+*Exemple code :
+
+        <dbname>test</dbname>
+	<table>
+		<tablename>account</tablename>
+		<column>
+			<cname>id</cname>
+			<type>int</type>
+			<value>11</value>
+			<AI>true</AI>
+		</column>
+		<column>
+			<cname>name</cname>
+			<type>VARCHAR</type>
+			<value>255</value>
+			<AI>false</AI>
+			<null>false</null>
+			<AsDefined>Prenom_Nom</AsDefined>
+		</column>
+		<key>id</key>
+	</table>
+	<table>
+		<tablename>test</tablename>
+		<column>
+			<cname>id_test</cname>
+			<type>int</type>
+			<value>11</value>
+			<AI>true</AI>
+		</column>
+		<key>id_test</key>
+	</table>
